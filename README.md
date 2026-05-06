@@ -74,18 +74,27 @@
 
 这些是当前公开可见的仓库。主力产品仓库有些仍在私有开发阶段，所以这里先放公开项目和可展示的工程痕迹。
 
-<p align="center">
-  <a href="https://github.com/xitangwang/xBuilderPulse">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=xitangwang&repo=xBuilderPulse&theme=transparent&hide_border=true&title_color=2563EB&text_color=334155&icon_color=14B8A6" alt="xBuilderPulse repo card" />
-  </a>
-  <a href="https://github.com/xitangwang/xitangwang.github.io">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=xitangwang&repo=xitangwang.github.io&theme=transparent&hide_border=true&title_color=F97316&text_color=334155&icon_color=2563EB" alt="xitangwang.github.io repo card" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/xitangwang/xBuilderPulse">xBuilderPulse</a></h3>
+      <p>Mobile-first reader for BuilderPulse Daily，把每日 AI 产品资讯整理成适合手机阅读的轻量工具。</p>
+      <p><code>TypeScript</code> <code>Mobile First</code> <code>Reader</code></p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/xitangwang/xitangwang.github.io">xitangwang.github.io</a></h3>
+      <p>早期个人站点仓库，记录从传统开发到独立产品实践之间的公开工程痕迹。</p>
+      <p><code>CSS</code> <code>GitHub Pages</code> <code>Personal Site</code></p>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xitangwang&show_icons=true&theme=transparent&hide_border=true&title_color=2563EB&text_color=334155&icon_color=14B8A6" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xitangwang&layout=compact&theme=transparent&hide_border=true&title_color=F97316&text_color=334155" alt="Top languages" />
+<p>
+  <strong>当前公开侧重点：</strong>
+  AI 产品、移动端工具、个人知识库、Build In Public。
+  <br />
+  <strong>主要技术栈：</strong>
+  TypeScript、Vue、Swift、Node.js、Obsidian 工作流。
 </p>
 
 ---
